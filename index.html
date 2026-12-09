@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usman Tariq — Management Consultant & Business Coach</title>
+<meta name="description" content="Personal website of Usman Tariq, management consultant and business coach based in Islamabad, Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17211c; --ink2:#3d4a43; --muted:#6b7a71;
+  --ivory:#faf7f1; --paper:#fffdf8; --line:#e5ddcb;
+  --green:#0c3b2e; --green2:#0f4a3a; --gold:#c79a32; --gold2:#e3bc62;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:"Playfair Display",serif}
+a{text-decoration:none;color:inherit}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(250,247,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:"Playfair Display",serif;font-size:22px;font-weight:700;letter-spacing:.3px}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:30px;font-size:14px;font-weight:600;color:var(--ink2)}
+.navlinks a:hover{color:var(--gold)}
+.navcta{background:var(--green);color:#fff;padding:9px 18px;border-radius:999px;font-size:13.5px;font-weight:700}
+.navcta:hover{background:var(--green2)}
+@media(max-width:760px){.navlinks{display:none}}
+
+/* Hero */
+.hero{padding:158px 0 84px;background:
+  radial-gradient(900px 480px at 85% -10%, rgba(199,154,50,.16), transparent 60%),
+  radial-gradient(700px 420px at -10% 30%, rgba(12,59,46,.10), transparent 55%), var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--green)}
+.kicker::before{content:"";width:34px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(44px,6.4vw,72px);line-height:1.06;font-weight:700;margin:18px 0 6px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .role{font-size:clamp(17px,2.2vw,21px);color:var(--ink2);font-weight:500;max-width:34ch}
+.hero p.lead{margin-top:18px;color:var(--muted);max-width:52ch;font-size:16.5px}
+.hero-actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:15px;transition:.25s}
+.btn-gold{background:var(--gold);color:#221a05}
+.btn-gold:hover{background:var(--gold2)}
+.btn-line{border:1.5px solid var(--green);color:var(--green)}
+.btn-line:hover{background:var(--green);color:#fff}
+.portrait{position:relative}
+.frame{position:relative;border-radius:22px;background:linear-gradient(160deg,var(--green) 0%,#082a20 100%);aspect-ratio:4/5;overflow:hidden;box-shadow:0 30px 60px -20px rgba(12,59,46,.45)}
+.frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(227,188,98,.5);border-radius:14px;pointer-events:none}
+.mono{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f4ead2}
+.mono .initials{font-family:"Playfair Display",serif;font-size:110px;font-weight:700;line-height:1;color:var(--gold2)}
+.mono .nm{margin-top:10px;font-size:15px;letter-spacing:3.5px;text-transform:uppercase}
+.mono .rl{font-size:12px;letter-spacing:2px;color:#cdbf9f;text-transform:uppercase;margin-top:4px}
+.badge{position:absolute;left:-14px;bottom:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:0 18px 36px -14px rgba(23,33,28,.35)}
+.badge b{display:block;font-size:19px;color:var(--green)}
+.badge span{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+
+/* Stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:30px;padding-bottom:30px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+.stat{text-align:center}
+.stat b{font-family:"Playfair Display",serif;font-size:36px;color:var(--green)}
+.stat span{display:block;font-size:12.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-top:2px}
+
+/* Sections */
+section{padding:88px 0}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head .kicker{margin-bottom:12px}
+.sec-head h2{font-size:clamp(30px,4vw,42px);line-height:1.15}
+.sec-head p{color:var(--muted);margin-top:12px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+.about-grid p{color:var(--ink2);margin-bottom:16px}
+.about-grid p b{color:var(--green)}
+.sig{font-family:"Playfair Display",serif;font-style:italic;font-size:24px;color:var(--green);margin-top:6px}
+.values{display:grid;gap:14px}
+.value{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.value .dot{flex:none;width:11px;height:11px;border-radius:50%;background:var(--gold);margin-top:8px}
+.value h3{font-size:17px;margin-bottom:2px}
+.value p{font-size:14.5px;color:var(--muted);margin:0}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 28px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(12,59,46,.35);border-color:var(--gold2)}
+.card .num{font-family:"Playfair Display",serif;font-size:15px;color:var(--gold);font-weight:700;letter-spacing:2px}
+.card h3{font-size:22px;margin:10px 0 8px}
+.card p{color:var(--muted);font-size:15px}
+
+/* Timeline */
+.timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:34px;display:grid;gap:34px}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-41px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--ivory)}
+.tl .yr{font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+.tl h3{font-size:20px;margin:4px 0 4px}
+.tl p{color:var(--muted);font-size:15px;max-width:62ch}
+
+/* Testimonials */
+.testis{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.testis{grid-template-columns:1fr}}
+.testi{background:var(--green);color:#eef3ec;border-radius:18px;padding:32px 30px}
+.testi p{font-family:"Playfair Display",serif;font-style:italic;font-size:19px;line-height:1.55}
+.testi .who{margin-top:18px;font-family:"Plus Jakarta Sans",sans-serif;font-style:normal;font-size:13.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gold2)}
+.testi .who span{display:block;color:#b9c8bd;font-weight:500;letter-spacing:.3px;text-transform:none;font-size:13px;margin-top:2px}
+
+/* Engage */
+.engage{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.engage{grid-template-columns:1fr}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 28px}
+.plan h3{font-size:21px;margin-bottom:8px}
+.plan p{color:var(--muted);font-size:15px}
+.plan.mid{background:var(--green);color:#eef3ec;border-color:var(--green)}
+.plan.mid p{color:#c3d2c6}
+
+/* CTA */
+.cta{background:linear-gradient(150deg,var(--green) 0%,#082a20 100%);border-radius:26px;padding:56px 40px;text-align:center;color:#f2efe4}
+.cta h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.cta h2 em{color:var(--gold2);font-style:italic}
+.cta p{color:#c3d2c6;max-width:52ch;margin:0 auto 28px}
+
+footer{padding:34px 0 44px;color:var(--muted);font-size:13.5px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Usman <span>Tariq</span></div>
+    <nav class="navlinks">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#journey">Journey</a><a href="#work">Work With Me</a>
+    </nav>
+    <a class="navcta" href="#contact">Book a Call</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Management Consultant · Business Coach</span>
+      <h1>Clarity first.<br>Growth <em>follows.</em></h1>
+      <p class="role">I help business owners turn busy companies into well-run companies.</p>
+      <p class="lead">For over a decade I have worked with traders, manufacturers and service businesses across Pakistan, fixing the systems behind their sales, teams and daily operations, so growth stops depending on one person's memory.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#contact">Start a Conversation</a>
+        <a class="btn btn-line" href="#journey">My Journey</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="frame">
+        <div class="mono">
+          <div class="initials">UT</div>
+          <div class="nm">Usman Tariq</div>
+          <div class="rl">Islamabad · Pakistan</div>
+        </div>
+      </div>
+      <div class="badge"><b>120+ businesses</b><span>advised since 2013</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>12+</b><span>Years of practice</span></div>
+    <div class="stat"><b>120+</b><span>Businesses advised</span></div>
+    <div class="stat"><b>15</b><span>Industries served</span></div>
+    <div class="stat"><b>300+</b><span>Team members trained</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">About</span>
+      <h2>The person behind the practice</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I started my career inside family businesses, where I learned early that most companies do not fail for lack of effort. They struggle because the record lives in the owner's head, and the business stops whenever he does.</p>
+        <p>Since then I have made it my work to <b>move the record out of people's heads and into simple systems</b> that any team can run: clear roles, honest numbers, and a weekly rhythm that keeps everyone aligned.</p>
+        <p>Today I advise owners directly, train their managers, and stay involved until the new way of working holds on its own.</p>
+        <div class="sig">Usman Tariq</div>
+      </div>
+      <div class="values reveal">
+        <div class="value"><span class="dot"></span><div><h3>Honest numbers</h3><p>Decisions from the record, not from memory or mood.</p></div></div>
+        <div class="value"><span class="dot"></span><div><h3>Simple systems</h3><p>If the team cannot run it without me, it is not finished.</p></div></div>
+        <div class="value"><span class="dot"></span><div><h3>People before process</h3><p>Systems serve the team, never the other way around.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Expertise</span>
+      <h2>What I am brought in to fix</h2>
+      <p>Four areas where growing businesses most often lose money, time and peace of mind.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="num">01</div><h3>Business Strategy</h3><p>A clear direction for the next two years: which customers, which products, and what to stop doing.</p></div>
+      <div class="card reveal"><div class="num">02</div><h3>Operations & Systems</h3><p>Stock, billing, records and reporting brought into one dependable routine the whole team follows.</p></div>
+      <div class="card reveal"><div class="num">03</div><h3>Sales Growth</h3><p>A sales process that does not depend on the owner's personal contacts, with follow-up that never slips.</p></div>
+      <div class="card reveal"><div class="num">04</div><h3>Team Training</h3><p>Managers trained to run their departments, so the owner can finally work on the business, not in it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Journey</span>
+      <h2>How I got here</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl reveal"><div class="yr">2013 — 2016</div><h3>Inside family businesses</h3><p>Started in operations roles in trading and distribution, learning how Pakistani businesses actually run day to day.</p></div>
+      <div class="tl reveal"><div class="yr">2017 — 2020</div><h3>First advisory clients</h3><p>Began advising retailers and service businesses on records, stock and sales routines. Word of mouth did the rest.</p></div>
+      <div class="tl reveal"><div class="yr">2021 — 2024</div><h3>Training practice grows</h3><p>Launched structured training for managers and sales teams; crossed 100 businesses advised across 15 industries.</p></div>
+      <div class="tl reveal"><div class="yr">2025 — Present</div><h3>Independent practice, Islamabad</h3><p>Now working with a small number of owners at a time, in depth, with a waiting list for new engagements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="testis">
+      <div class="testi reveal"><p>"Usman moved our whole record out of my head and into a system my team runs without me. For the first time in twenty years, I took a holiday and the business did not call me."</p><div class="who"> Haji Muhammad Siddique <span>Owner, Siddique Traders, Lahore</span></div></div>
+      <div class="testi reveal"><p>"He does not bring jargon. He sits with your people, watches how the work really happens, and fixes that. Our follow-up on enquiries alone paid for his fee many times over."</p><div class="who"> Fatima Noor <span>Director, Noor Education Group, Karachi</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Work With Me</span>
+      <h2>Three ways to engage</h2>
+    </div>
+    <div class="engage">
+      <div class="plan reveal"><h3>Advisory Session</h3><p>A focused half-day on one problem: your numbers, your team or your next move. You leave with a written action list.</p></div>
+      <div class="plan mid reveal"><h3>Systems Engagement</h3><p>A three-month engagement to rebuild one part of the business properly, with your team trained to run it.</p></div>
+      <div class="plan reveal"><h3>Team Training</h3><p>Practical workshops for managers and sales teams, built around your own business, not textbook examples.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>Let us talk about <em>your business.</em></h2>
+      <p>The first conversation is free and unhurried. Bring your hardest problem; we will see honestly whether I can help.</p>
+      <a class="btn btn-gold" href="https://wa.me/923420963179?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20book%20a%20call." target="_blank" rel="noopener">Message on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 Usman Tariq · Islamabad, Pakistan</div>
+    <div>Sample personal website, prepared by <b>eSYSTUM</b> · Demonstration content</div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
